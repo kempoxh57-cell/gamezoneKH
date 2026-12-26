@@ -1,0 +1,195 @@
+.card-media {
+    position: relative;
+    flex: none;
+}
+.publisher-card .artwork {
+    aspect-ratio: 2 / 3;
+}
+.card-media .preview-float {
+    position: absolute;
+    z-index: 2;
+    bottom: 14px;
+    right: 14px;
+    background: #090b19ce;
+}
+.publisher-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+.listing .publisher-card {
+    flex-direction: row;
+}
+.publisher-card .card-info {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+}
+.publisher-card .card-title {
+    line-height: 1.18;
+    text-wrap: pretty;
+    overflow-wrap: anywhere;
+}
+.publisher-card .card-info > .between:last-child {
+    margin-top: auto;
+    gap: 6px;
+}
+.publisher-card .card-info small {
+    overflow-wrap: anywhere;
+}
+.card-play {
+    display: grid;
+    place-items: center;
+    position: absolute;
+    bottom: 14px;
+    left: 14px;
+    width: 46px;
+    height: 46px;
+    background: #090b19ce;
+    border: 1px solid #e5dbff85;
+    border-radius: 50%;
+    color: #fff;
+    box-shadow: 0 4px 25px #09031380;
+    transition:
+        transform 0.28s ease,
+        opacity 0.24s ease,
+        background 0.2s ease;
+}
+.card-play svg {
+    fill: currentColor;
+    width: 18px;
+    margin-left: 2px;
+}
+.card-play:hover,
+.card-play:focus-visible {
+    background: #7c46ee;
+}
+@media (hover: hover) and (pointer: fine) {
+    .game-card:not(:hover, :focus-within) .card-play {
+        opacity: 0;
+        transform: translateY(10px) scale(0.75);
+    }
+}
+#viewer {
+    background: #101522;
+    color: #f8fafc;
+    border: 1px solid #aa8bff60;
+    overflow: auto;
+    max-height: 92dvh;
+    box-shadow:
+        0 12px 60px #000b,
+        0 0 36px #8b5cf622;
+}
+#viewer.cinema {
+    width: min(94vw, 1080px, 129dvh);
+}
+#viewer iframe,
+[data-trailer-preview] iframe {
+    width: 100%;
+    height: auto;
+    max-height: none;
+    aspect-ratio: 16 / 9;
+    display: block;
+    border: none;
+    background: #070a12;
+}
+#viewer footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 16px 22px;
+    gap: 12px;
+    font-size: 14px;
+    background: #101522;
+    margin: 0;
+}
+#viewer footer button,
+#viewer .game-preview button {
+    position: static;
+}
+#viewer .game-preview img {
+    width: 100%;
+    border-radius: 0;
+}
+#viewer .game-preview .stack {
+    padding: clamp(20px, 4vw, 36px);
+}
+#viewer .game-preview h2 {
+    font-size: clamp(23px, 4vw, 36px);
+}
+#viewer .game-preview .primary {
+    background: linear-gradient(115deg, #914ffa, #6434d5);
+}
+#viewer > button {
+    background: #070a12da;
+    border: 1px solid #ffffff42;
+}
+#viewer::backdrop {
+    background: #02040ddd;
+    backdrop-filter: blur(8px);
+}
+[data-trailer-preview] {
+    max-width: 560px;
+    display: grid;
+    gap: 12px;
+}
+[data-trailer-preview]:empty {
+    display: none;
+}
+.details > .stack,
+.facts > div {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+.details h1 {
+    text-wrap: balance;
+}
+.hero .scene[srcset] {
+    object-position: 68% 40%;
+}
+.hero h1.long {
+    text-wrap: balance;
+}
+@media (min-width: 701px) and (max-width: 1000px) {
+    .hero .thumbs button {
+        width: calc((100% - 32px) / 5);
+    }
+    .hero h1.long {
+        font-size: clamp(50px, 6.5vw, 62px);
+    }
+}
+@media (max-width: 760px) {
+    .publisher-card .card-info {
+        padding: 12px;
+    }
+    .publisher-card .card-title {
+        font-size: 16px;
+    }
+    .publisher-card .add {
+        flex-shrink: 0;
+    }
+    .card-play {
+        width: 40px;
+        height: 40px;
+        bottom: 10px;
+        left: 10px;
+    }
+    .details h1 {
+        font-size: clamp(30px, 7vw, 42px);
+    }
+}
+@media (max-width: 700px) {
+    .hero .thumbs button {
+        width: calc((100% - 20px) / 5);
+        min-height: 38px;
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    .card-play,
+    #viewer {
+        animation: none;
+        transition: none;
+    }
+}

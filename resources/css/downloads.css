@@ -1,0 +1,214 @@
+.zip-control {
+    min-width: 0;
+    position: relative;
+    display: grid;
+    gap: 6px;
+    justify-items: start;
+}
+.zip-control form {
+    width: 100%;
+}
+.coming-soon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 42px;
+    padding: 8px 15px;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 1.45;
+    color: #98ecff;
+    border: 1px solid #48dfff59;
+    background: linear-gradient(110deg, #113449, #192044);
+    border-radius: 11px;
+}
+.coming-soon svg {
+    width: 17px;
+    height: 17px;
+    flex: none;
+}
+a.coming-soon:is(:hover, :focus-visible) {
+    border-color: #6ce4ff;
+    color: #fff;
+    box-shadow: 0 0 16px #00d4ff29;
+}
+.card-zip .coming-soon,
+.zip-suggestion .coming-soon {
+    width: 100%;
+    padding-inline: 6px;
+    font-size: clamp(12px, 1vw, 14px);
+    gap: 5px;
+}
+.zip-control .btn.zip-btn {
+    min-width: 0;
+    width: 100%;
+    background: linear-gradient(111deg, #a058f3, #7140e4 58%, #4d55ef);
+    color: white;
+    border: 1px solid #b28bff5c;
+    border-radius: 12px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 9px;
+    font-weight: 750;
+    white-space: nowrap;
+    padding-inline: clamp(15px, 1.4vw, 24px);
+    box-shadow: 0 4px 18px #6932d92b;
+    transition:
+        transform 0.22s ease,
+        box-shadow 0.25s ease,
+        filter 0.2s;
+}
+.zip-control .zip-btn svg {
+    width: 18px;
+    height: 18px;
+    fill: none;
+    color: #fff;
+    flex: none;
+}
+.zip-control .zip-btn:not(:disabled):hover,
+.zip-control .zip-btn:focus-visible {
+    box-shadow: 0 0 24px #9350ff7d;
+    transform: translateY(-2px);
+    filter: brightness(1.13);
+}
+.zip-control .zip-btn:disabled {
+    opacity: 0.52;
+    cursor: not-allowed;
+    filter: saturate(0.45);
+}
+.zip-control .zip-btn.waiting {
+    pointer-events: none;
+}
+.zip-notice,
+.pay-game .zip-notice {
+    font-weight: 650;
+    color: #79e3ff;
+    font-size: 12px;
+}
+.zip-control .zip-missing {
+    font-size: 12px;
+    color: #c4bedb;
+    white-space: normal;
+}
+.actions {
+    flex-wrap: wrap;
+}
+.actions .zip-control {
+    align-self: center;
+}
+.actions:has(.zip-missing) {
+    align-items: flex-start;
+}
+.card-zip {
+    margin-top: auto;
+    display: grid;
+    gap: 10px;
+}
+.card-zip .between:empty {
+    display: none;
+}
+.card-zip .zip-control {
+    width: 100%;
+}
+.card-zip .zip-btn,
+.zip-suggestion .zip-btn {
+    height: 42px;
+    padding-inline: 9px;
+    gap: 7px;
+    font-size: 14px;
+    border-radius: 10px;
+}
+.zip-suggestion {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 9px 0;
+}
+.zip-suggestion .cart-line {
+    min-width: 0;
+    flex: 1;
+    padding: 0;
+}
+.zip-suggestion .cart-line img {
+    flex: none;
+    width: 44px;
+    height: 66px;
+    object-fit: cover;
+    border-radius: 7px;
+}
+.zip-suggestion .cart-line small {
+    display: block;
+    margin-top: 4px;
+}
+.zip-suggestion .zip-control {
+    flex: 0 0 145px;
+}
+#matches {
+    max-height: 62dvh;
+    overflow: auto;
+}
+#viewer .zip-control button {
+    position: static;
+}
+#viewer .game-preview .zip-control {
+    align-self: end;
+}
+.library-actions .zip-control {
+    flex: 1;
+}
+.library-actions .zip-control .zip-btn {
+    min-height: 42px;
+}
+@media (max-width: 760px) {
+    .card-zip .zip-btn,
+    .zip-suggestion .zip-btn {
+        font-size: 12px;
+        padding-inline: 6px;
+        gap: 5px;
+    }
+    .card-zip .zip-btn svg,
+    .zip-suggestion .zip-btn svg {
+        width: 15px;
+    }
+    .zip-suggestion {
+        gap: 6px;
+        font-size: 12px;
+    }
+    .zip-suggestion .zip-control {
+        flex-basis: 125px;
+    }
+    .zip-suggestion .cart-line {
+        gap: 7px;
+    }
+    .zip-suggestion .cart-line img {
+        width: 36px;
+        height: 54px;
+    }
+    .pay-product .zip-control {
+        width: 100%;
+    }
+    .hero .actions .zip-btn {
+        font-size: 13px;
+        padding-inline: 11px;
+        gap: 6px;
+    }
+    .hero .actions > form .secondary {
+        width: 45px;
+        padding-inline: 0;
+        font-size: 0;
+        gap: 0;
+    }
+    .details .actions .zip-control {
+        width: 100%;
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    .zip-control .zip-btn,
+    .zip-control .zip-btn.waiting::after {
+        transition: none;
+        animation: none;
+    }
+}

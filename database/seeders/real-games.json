@@ -1,0 +1,1129 @@
+[
+    {
+        "catalog_key": "3240220",
+        "title": "Grand Theft Auto V Enhanced",
+        "edition": "Enhanced",
+        "developer": "Rockstar North",
+        "publisher": "Rockstar Games",
+        "release_date": "2025-03-04",
+        "genres": [
+            "Open World",
+            "Action",
+            "Shooting"
+        ],
+        "platform": "Steam",
+        "summary": "Plan a heist across Los Santos with three criminals who have very different ideas about the perfect score.",
+        "description": "Switch between Franklin, Michael and Trevor to line up a crew, choose an approach and make your getaway. The Enhanced PC edition adds ray tracing options and faster loading on supported hardware.",
+        "hero": 1,
+        "featured": true,
+        "official_url": "https://store.steampowered.com/app/3240220/",
+        "trailer_url": "https://www.youtube.com/watch?v=dtJj0So2yq4",
+        "channel": "Rockstar Games",
+        "video_title": "Experience the Best Version of GTAV and GTA Online on PC with GTAV Enhanced",
+        "minimum": {
+            "OS": "Windows 10 (latest service pack)",
+            "CPU": "Intel Core i7-4770 | AMD FX-9590",
+            "GPU": "NVIDIA GeForce GTX 1630 (4GB VRAM) | AMD Radeon RX 6400 (4GB VRAM)",
+            "RAM": "8 GB RAM",
+            "Storage": "105 GB SSD",
+            "DirectX": "Not listed"
+        },
+        "recommended": {
+            "OS": "Windows 11",
+            "CPU": "Intel Core i5-9600K | AMD Ryzen 5 3600",
+            "GPU": "NVIDIA GeForce RTX 3060 (8GB VRAM) | AMD Radeon RX 6600XT (8GB VRAM)",
+            "RAM": "16 GB RAM",
+            "Storage": "105 GB DirectStorage SSD",
+            "DirectX": "Not listed"
+        }
+    },
+    {
+        "catalog_key": "1547000",
+        "title": "Grand Theft Auto: San Andreas – The Definitive Edition",
+        "edition": "The Definitive Edition",
+        "developer": "Rockstar Games",
+        "publisher": "Rockstar Games",
+        "release_date": "2021-11-11",
+        "genres": [
+            "Open World",
+            "Action"
+        ],
+        "platform": "Steam",
+        "summary": "CJ returns to Los Santos to find his family scattered and his neighborhood under pressure.",
+        "description": "Drive across three cities and the countryside between them as Carl rebuilds his ties to Grove Street. The Definitive Edition revises the controls and lighting of the original adventure.",
+        "hero": null,
+        "featured": false,
+        "official_url": "https://store.steampowered.com/app/1547000/",
+        "trailer_url": "https://www.youtube.com/watch?v=H4rYVsJ4v9Y",
+        "channel": "Rockstar Games",
+        "video_title": "Grand Theft Auto: San Andreas – The Definitive Edition Comparison Video",
+        "minimum": {
+            "OS": "Windows 10",
+            "CPU": "Intel Core i5-6600K / AMD FX-6300",
+            "GPU": "Nvidia GeForce GTX 760 2GB / AMD Radeon R9 280 3GB",
+            "RAM": "8GB GB RAM",
+            "Storage": "19 GB",
+            "DirectX": "Not listed"
+        },
+        "recommended": {
+            "OS": "Windows 10",
+            "CPU": "Intel Core i7-6600K / AMD Ryzen 5 2600",
+            "GPU": "Nvidia GeForce GTX 970 4GB / AMD Radeon RX 570 4GB",
+            "RAM": "16 GB RAM",
+            "Storage": "19 GB",
+            "DirectX": "Not listed"
+        }
+    },
+    {
+        "catalog_key": "12210",
+        "title": "Grand Theft Auto IV: The Complete Edition",
+        "edition": "The Complete Edition",
+        "developer": "Rockstar North, Rockstar Toronto",
+        "publisher": "Rockstar Games",
+        "release_date": "2020-03-24",
+        "genres": [
+            "Open World",
+            "Action"
+        ],
+        "platform": "Steam",
+        "summary": "Niko Bellic comes to Liberty City in search of a fresh start and finds his cousin deep in debt.",
+        "description": "The Complete Edition pairs Niko’s story with The Lost and Damned and The Ballad of Gay Tony. Each campaign follows a different side of the same city.",
+        "hero": null,
+        "featured": false,
+        "official_url": "https://store.steampowered.com/app/12210/",
+        "trailer_url": "https://www.youtube.com/watch?v=ZQzIZkxsWYw",
+        "channel": "Rockstar Games",
+        "video_title": "Grand Theft Auto IV: Complete Edition – Available on the Rockstar Games Launcher",
+        "minimum": {
+            "OS": "Windows 10 64-bit",
+            "CPU": "Core 2 Quad Q6600 / Phenom 9850 Quad-Core",
+            "GPU": "512 MB NVIDIA 8600 / ATI 3870",
+            "RAM": "2 GB",
+            "Storage": "22 GB",
+            "DirectX": "9.0c compatible"
+        },
+        "recommended": {
+            "OS": "Not published",
+            "CPU": "Not published",
+            "GPU": "Not published",
+            "RAM": "Not published",
+            "Storage": "Not published",
+            "DirectX": "Not published"
+        }
+    },
+    {
+        "catalog_key": "1546990",
+        "title": "Grand Theft Auto: Vice City – The Definitive Edition",
+        "edition": "The Definitive Edition",
+        "developer": "Rockstar Games",
+        "publisher": "Rockstar Games",
+        "release_date": "2021-11-11",
+        "genres": [
+            "Open World",
+            "Action"
+        ],
+        "platform": "Steam",
+        "summary": "A deal goes wrong and leaves Tommy Vercetti stranded in a coastal city in the 1980s.",
+        "description": "Trace the missing money through nightclubs and marina docks, then buy businesses to expand Tommy’s influence. This edition updates the city lighting and controls.",
+        "hero": null,
+        "featured": false,
+        "official_url": "https://store.steampowered.com/app/1546990/",
+        "trailer_url": "https://www.youtube.com/watch?v=QYAMp13Yi04",
+        "channel": "Rockstar Games",
+        "video_title": "Grand Theft Auto: Vice City – The Definitive Edition Comparison Video",
+        "minimum": {
+            "OS": "Windows 10",
+            "CPU": "Intel Core i5-6600K / AMD FX-6300",
+            "GPU": "Nvidia GeForce GTX 760 2GB / AMD Radeon R9 280 3GB",
+            "RAM": "8 GB RAM",
+            "Storage": "10 GB",
+            "DirectX": "Not listed"
+        },
+        "recommended": {
+            "OS": "Windows 10",
+            "CPU": "Processor: Intel Core i7-6600K / AMD Ryzen 5 2600",
+            "GPU": "Nvidia GeForce GTX 970 4GB / AMD Radeon RX 570 4GB",
+            "RAM": "16 GB RAM",
+            "Storage": "10 GB",
+            "DirectX": "Not listed"
+        }
+    },
+    {
+        "catalog_key": "1174180",
+        "title": "Red Dead Redemption 2",
+        "edition": "Standard",
+        "developer": "Rockstar Games",
+        "publisher": "Rockstar Games",
+        "release_date": "2019-11-05",
+        "genres": [
+            "Open World",
+            "Adventure",
+            "Action"
+        ],
+        "platform": "Steam",
+        "summary": "Ride with Arthur Morgan as the Van der Linde gang makes its last stand in a changing American West.",
+        "description": "A robbery in Blackwater sends the camp on the run. Hunt for provisions, track down debts and decide which loyalties Arthur can still afford to keep.",
+        "hero": 2,
+        "featured": true,
+        "official_url": "https://store.steampowered.com/app/1174180/",
+        "trailer_url": "https://www.youtube.com/watch?v=g-WKpapqVU8",
+        "channel": "Rockstar Games",
+        "video_title": "Red Dead Redemption 2 PC Launch Trailer",
+        "minimum": {
+            "OS": "Windows 10 - 64-bit",
+            "CPU": "Intel Core i5-2500K / AMD FX-6300",
+            "GPU": "Nvidia GeForce GTX 770 2GB / AMD Radeon R9 280 3GB",
+            "RAM": "8 GB RAM",
+            "Storage": "150 GB",
+            "DirectX": "Not listed"
+        },
+        "recommended": {
+            "OS": "Windows 10 - 64-bit",
+            "CPU": "Intel Core i7-4770K / AMD Ryzen 5 1500X",
+            "GPU": "Nvidia GeForce GTX 1060 6GB / AMD Radeon RX 480 4GB",
+            "RAM": "12 GB RAM",
+            "Storage": "150 GB",
+            "DirectX": "Not listed"
+        }
+    },
+    {
+        "catalog_key": "1551360",
+        "title": "Forza Horizon 5",
+        "edition": "Standard",
+        "developer": "Playground Games",
+        "publisher": "Xbox Game Studios",
+        "release_date": "2021-11-09",
+        "genres": [
+            "Racing",
+            "Open World"
+        ],
+        "platform": "Steam",
+        "summary": "Race from the coast to a volcanic summit in a festival that spans Mexico.",
+        "description": "Build a garage around street races, dirt trails or long cross-country runs. Seasonal weather changes the roads, and EventLab lets players design their own challenges.",
+        "hero": 3,
+        "featured": true,
+        "official_url": "https://store.steampowered.com/app/1551360/",
+        "trailer_url": "https://www.youtube.com/watch?v=Rv7xLt5yNsM",
+        "channel": "XBOX",
+        "video_title": "Forza Horizon 5 - Official Launch Trailer",
+        "minimum": {
+            "OS": "Windows 10 version 18362.0 or higher",
+            "CPU": "Intel i5-4460 or AMD Ryzen 3 1200",
+            "GPU": "NVidia GTX 970, AMD RX 470, OR Intel Arc A380",
+            "RAM": "8 GB RAM",
+            "Storage": "110 GB",
+            "DirectX": "Version 12"
+        },
+        "recommended": {
+            "OS": "Windows 10 version 18362.0 or higher",
+            "CPU": "Intel i5-8400 or AMD Ryzen 5 1500X",
+            "GPU": "NVidia GTX 1070, AMD RX 590, OR Intel Arc A750",
+            "RAM": "16 GB RAM",
+            "Storage": "110 GB",
+            "DirectX": "Version 12"
+        }
+    },
+    {
+        "catalog_key": "1293830",
+        "title": "Forza Horizon 4",
+        "edition": "Standard",
+        "developer": "Playground Games",
+        "publisher": "Xbox Game Studios",
+        "release_date": "2018-10-02",
+        "genres": [
+            "Racing",
+            "Open World"
+        ],
+        "platform": "Steam",
+        "summary": "Drive the same British roads through four distinct seasons.",
+        "description": "Ice opens shortcuts across lakes and autumn rain changes the grip on country lanes. Digital sales ended in December 2024. Existing owners can still access their copies.",
+        "hero": null,
+        "featured": false,
+        "official_url": "https://store.steampowered.com/app/1293830/",
+        "trailer_url": "https://www.youtube.com/watch?v=RCRYs7yfeo4",
+        "channel": "GameSpot Trailers",
+        "video_title": "Forza Horizon 4 - Official Launch Trailer",
+        "minimum": {
+            "OS": "Windows 10 version 15063.0 or higher",
+            "CPU": "Intel i3-4170 @ 3.7Ghz OR Intel i5 750 @ 2.67Ghz",
+            "GPU": "NVidia 650TI OR AMD R7 250x",
+            "RAM": "8 GB RAM",
+            "Storage": "80 GB",
+            "DirectX": "Version 12"
+        },
+        "recommended": {
+            "OS": "Windows 10 version 15063.0 or higher",
+            "CPU": "Intel i7-3820 @ 3.6Ghz",
+            "GPU": "NVidia GTX 970 OR NVidia GTX 1060 3GB OR AMD R9 290x OR AMD RX 470",
+            "RAM": "12 GB RAM",
+            "Storage": "100 GB",
+            "DirectX": "Version 12"
+        },
+        "replaces_trailer": "https://www.youtube.com/watch?v=_a-hEzrYEL0"
+    },
+    {
+        "catalog_key": "1091500",
+        "title": "Cyberpunk 2077",
+        "edition": "Base game",
+        "developer": "CD PROJEKT RED",
+        "publisher": "CD PROJEKT RED",
+        "release_date": "2020-12-10",
+        "genres": [
+            "RPG",
+            "Open World",
+            "Action"
+        ],
+        "platform": "Steam",
+        "summary": "Take a job as V, a mercenary sharing a mind with a dead rock star in Night City.",
+        "description": "Pick your cyberware and build a reputation across the city’s districts. A secured building might call for a quiet hack, a hidden entrance or a very loud diversion.",
+        "hero": 4,
+        "featured": true,
+        "official_url": "https://store.steampowered.com/app/1091500/",
+        "trailer_url": "https://www.youtube.com/watch?v=BO8lX3hDU30",
+        "channel": "Cyberpunk 2077",
+        "video_title": "Cyberpunk 2077 — Official Gameplay Trailer",
+        "minimum": {
+            "OS": "64-bit Windows 10",
+            "CPU": "Core i7-6700 or Ryzen 5 1600",
+            "GPU": "GeForce GTX 1060 6GB or Radeon RX 580 8GB or Arc A380",
+            "RAM": "12 GB RAM",
+            "Storage": "70 GB SSD",
+            "DirectX": "Version 12"
+        },
+        "recommended": {
+            "OS": "64-bit Windows 10",
+            "CPU": "Core i7-12700 or Ryzen 7 7800X3D",
+            "GPU": "GeForce RTX 2060 SUPER or Radeon RX 5700 XT or Arc A770",
+            "RAM": "16 GB RAM",
+            "Storage": "70 GB SSD",
+            "DirectX": "Version 12"
+        },
+        "replaces_trailer": "https://www.youtube.com/watch?v=UnA7tepsc7s"
+    },
+    {
+        "catalog_key": "minecraft",
+        "title": "Minecraft: Java & Bedrock Edition for PC",
+        "edition": "Java & Bedrock Edition for PC",
+        "developer": "Mojang Studios",
+        "publisher": "Xbox Game Studios",
+        "release_date": "2022-06-07",
+        "genres": [
+            "Survival",
+            "Open World",
+            "Adventure"
+        ],
+        "platform": "Minecraft Launcher",
+        "summary": "Start with an empty inventory and build a home one block at a time.",
+        "description": "Explore underground biomes in Survival or experiment with unlimited materials in Creative. The PC bundle includes Java Edition and Bedrock Edition, with separate multiplayer communities.",
+        "hero": null,
+        "featured": true,
+        "official_url": "https://www.minecraft.net/en-us/store/minecraft-java-bedrock-edition-pc",
+        "trailer_url": "https://www.youtube.com/watch?v=qNMfF9TYETM",
+        "channel": "Minecraft",
+        "video_title": "Minecraft: Java & Bedrock Edition – Official Trailer",
+        "minimum": {
+            "OS": "Java · Windows 10 64-bit / Bedrock · Windows 10 (19041+)",
+            "CPU": "Java · i3-10100 / Ryzen 3 3100 · Bedrock · Celeron J4105 / FX-4100",
+            "GPU": "Java · GTX 950 / RX 460 (2 GB) · Bedrock · Intel HD 4000 / Radeon R5 220",
+            "RAM": "Java · 8 GB (12 GB with integrated graphics) / Bedrock · 4 GB",
+            "Storage": "Java · 2 GB / Bedrock · 4 GB",
+            "DirectX": "Java uses Vulkan 1.3 / Bedrock · Not listed"
+        },
+        "recommended": {
+            "OS": "Java · Windows 11 / Bedrock · Windows 10 (19041+)",
+            "CPU": "Java · i5-12400 / Ryzen 5 5600 · Bedrock · i7-6500U / A8-6600K",
+            "GPU": "Java · RTX 2060 / RX 5600 XT (6 GB) · Bedrock · GeForce 940M / HD 8570D",
+            "RAM": "Java · 16 GB / Bedrock · 8 GB",
+            "Storage": "Java · 4 GB / Bedrock · 8 GB",
+            "DirectX": "Java uses Vulkan 1.3 / Bedrock · Not listed"
+        }
+    },
+    {
+        "catalog_key": "2050650",
+        "title": "Resident Evil 4",
+        "edition": "2023 remake",
+        "developer": "CAPCOM Co., Ltd.",
+        "publisher": "CAPCOM Co., Ltd.",
+        "release_date": "2023-03-24",
+        "genres": [
+            "Horror",
+            "Survival",
+            "Action"
+        ],
+        "platform": "Steam",
+        "summary": "Leon S. Kennedy follows a lead on the missing president’s daughter to a remote European village.",
+        "description": "Read an attacker’s movement, parry with the knife and decide when to spend precious ammunition. The remake revisits the village, castle and island with reworked encounters.",
+        "hero": null,
+        "featured": true,
+        "official_url": "https://store.steampowered.com/app/2050650/",
+        "trailer_url": "https://www.youtube.com/watch?v=eR1jueJOXPo",
+        "channel": "Capcom USA",
+        "video_title": "Resident Evil 4 - Launch Trailer",
+        "minimum": {
+            "OS": "Windows 10 (64 bit)",
+            "CPU": "AMD Ryzen 3 1200 / Intel Core i5-7500",
+            "GPU": "AMD Radeon RX 560 with 4GB VRAM / NVIDIA GeForce GTX 1050 Ti with 4GB VRAM",
+            "RAM": "8 GB RAM",
+            "Storage": "≈57.3 GiB base depot · extras vary",
+            "DirectX": "Version 12"
+        },
+        "recommended": {
+            "OS": "Windows 10 (64 bit)/Windows 11 (64 bit)",
+            "CPU": "AMD Ryzen 5 3600 / Intel Core i7 8700",
+            "GPU": "AMD Radeon RX 5700 / NVIDIA GeForce GTX 1070",
+            "RAM": "16 GB RAM",
+            "Storage": "≈57.3 GiB base depot · extras vary",
+            "DirectX": "Version 12"
+        }
+    },
+    {
+        "catalog_key": "1196590",
+        "title": "Resident Evil Village",
+        "edition": "Standard",
+        "developer": "CAPCOM Co., Ltd.",
+        "publisher": "CAPCOM Co., Ltd.",
+        "release_date": "2021-05-07",
+        "genres": [
+            "Horror",
+            "Survival"
+        ],
+        "platform": "Steam",
+        "summary": "Ethan Winters searches for his daughter in a village overlooked by a castle.",
+        "description": "Move between the village and the domains of its four lords. Trade with the Duke and balance ammunition against healing supplies as Ethan retraces his family’s disappearance.",
+        "hero": null,
+        "featured": false,
+        "official_url": "https://store.steampowered.com/app/1196590/",
+        "trailer_url": "https://www.youtube.com/watch?v=QKocYiRHYlI",
+        "channel": "Resident Evil",
+        "video_title": "Resident Evil Village - Launch Trailer",
+        "minimum": {
+            "OS": "Windows 10 (64 bit)",
+            "CPU": "AMD Ryzen 3 1200 ／ Intel Core i5-7500",
+            "GPU": "AMD Radeon RX 560 with 4GB VRAM ／ NVIDIA GeForce GTX 1050 Ti with 4GB VRAM",
+            "RAM": "8 GB RAM",
+            "Storage": "≈30.6 GiB base depot · extras vary",
+            "DirectX": "Version 12"
+        },
+        "recommended": {
+            "OS": "Windows 10 (64 bit)/Windows 11 (64 bit)",
+            "CPU": "AMD Ryzen 5 3600 ／ Intel Core i7 8700",
+            "GPU": "AMD Radeon RX 5700 ／ NVIDIA GeForce GTX 1070",
+            "RAM": "16 GB RAM",
+            "Storage": "≈30.6 GiB base depot · extras vary",
+            "DirectX": "Version 12"
+        }
+    },
+    {
+        "catalog_key": "1593500",
+        "title": "God of War",
+        "edition": "PC edition",
+        "developer": "Santa Monica Studio, Jetpack Interactive",
+        "publisher": "PlayStation Publishing LLC",
+        "release_date": "2022-01-14",
+        "genres": [
+            "Action",
+            "Adventure"
+        ],
+        "platform": "Steam",
+        "summary": "Kratos and Atreus set out to carry a loved one’s ashes to the highest peak in the realms.",
+        "description": "The Leviathan Axe can pin an enemy or freeze a mechanism until Kratos recalls it. Atreus reads runes and lends his bow to the journey through Norse myth.",
+        "hero": null,
+        "featured": false,
+        "official_url": "https://store.steampowered.com/app/1593500/",
+        "trailer_url": "https://www.youtube.com/watch?v=RQK_40a0XUY",
+        "channel": "PlayStation",
+        "video_title": "God of War - Features Trailer | PC",
+        "minimum": {
+            "OS": "Windows 10",
+            "CPU": "Intel i5-2500k (4 core 3.3 GHz) or AMD Ryzen 3 1200 (4 core 3.1 GHz)",
+            "GPU": "NVIDIA GTX 960 (4 GB) or AMD R9 290X (4 GB)",
+            "RAM": "8 GB RAM",
+            "Storage": "70 GB",
+            "DirectX": "Version 11"
+        },
+        "recommended": {
+            "OS": "Windows 10",
+            "CPU": "Intel i5-6600k (4 core 3.5 GHz) or AMD Ryzen 5 2400 G (4 core 3.6 GHz)",
+            "GPU": "NVIDIA GTX 1060 (6 GB) or AMD RX 570 (4 GB)",
+            "RAM": "8 GB RAM",
+            "Storage": "70 GB",
+            "DirectX": "Version 11"
+        }
+    },
+    {
+        "catalog_key": "2322010",
+        "title": "God of War Ragnarök",
+        "edition": "PC edition",
+        "developer": "Santa Monica Studio, Jetpack Interactive",
+        "publisher": "PlayStation Publishing LLC",
+        "release_date": "2024-09-19",
+        "genres": [
+            "Action",
+            "Adventure"
+        ],
+        "platform": "Steam",
+        "summary": "As Fimbulwinter closes in, Kratos and Atreus search the Nine Realms for a way to change their fate.",
+        "description": "Return to familiar lands and meet new allies as Atreus investigates a prophecy. The PC release also includes the combat challenges and story of Valhalla.",
+        "hero": null,
+        "featured": true,
+        "official_url": "https://store.steampowered.com/app/2322010/",
+        "trailer_url": "https://www.youtube.com/watch?v=nBwxyqq1ON4",
+        "channel": "PlayStation",
+        "video_title": "God of War Ragnarök - Launch Trailer | PC Games",
+        "minimum": {
+            "OS": "Windows 10 20H1",
+            "CPU": "Intel i5-4670k or AMD Ryzen 3 1200",
+            "GPU": "NVIDIA GTX 1060 (6GB) or AMD RX 5500 XT (8GB) or Intel Arc A750",
+            "RAM": "8 GB RAM",
+            "Storage": "190 GB SSD",
+            "DirectX": "Version 12"
+        },
+        "recommended": {
+            "OS": "Windows 10 20H1",
+            "CPU": "Intel i5-8600 or AMD Ryzen 5 3600",
+            "GPU": "NVIDIA RTX 2060 Super or AMD RX 5700 or Intel Arc A770",
+            "RAM": "16 GB RAM",
+            "Storage": "190 GB SSD",
+            "DirectX": "Version 12"
+        }
+    },
+    {
+        "catalog_key": "1817070",
+        "title": "Marvel's Spider-Man Remastered",
+        "edition": "Remastered",
+        "developer": "Insomniac Games, Nixxes Software",
+        "publisher": "PlayStation Publishing LLC",
+        "release_date": "2022-08-12",
+        "genres": [
+            "Action",
+            "Open World",
+            "Adventure"
+        ],
+        "platform": "Steam",
+        "summary": "Swing over Manhattan as an experienced Peter Parker faces a new threat to the city.",
+        "description": "Chain web swings into rooftop chases, then use gadgets and aerial combos to clear enemy bases. The remaster includes all three chapters of The City That Never Sleeps.",
+        "hero": null,
+        "featured": false,
+        "official_url": "https://store.steampowered.com/app/1817070/",
+        "trailer_url": "https://www.youtube.com/watch?v=Tsf5Wjb1uAM",
+        "channel": "PlayStation",
+        "video_title": "Marvel’s Spider-Man Remastered – Launch Trailer I PC Games",
+        "minimum": {
+            "OS": "Windows 10 64-bit",
+            "CPU": "Intel Core i3-4160, 3.6 GHz or AMD equivalent",
+            "GPU": "NVIDIA GTX 950 or AMD Radeon RX 470",
+            "RAM": "8 GB RAM",
+            "Storage": "75 GB",
+            "DirectX": "Version 12"
+        },
+        "recommended": {
+            "OS": "Windows 10 64-bit",
+            "CPU": "Intel Core i5-4670, 3.4 Ghz or AMD Ryzen5 1600, 3.2 Ghz",
+            "GPU": "NVIDIA GTX 1060 6GB or AMD Radeon RX 580 8GB",
+            "RAM": "16 GB RAM",
+            "Storage": "75 GB",
+            "DirectX": "Version 12"
+        }
+    },
+    {
+        "catalog_key": "2651280",
+        "title": "Marvel's Spider-Man 2",
+        "edition": "PC edition",
+        "developer": "Insomniac Games, Nixxes Software",
+        "publisher": "PlayStation Publishing LLC",
+        "release_date": "2025-01-30",
+        "genres": [
+            "Action",
+            "Adventure",
+            "Open World"
+        ],
+        "platform": "Steam",
+        "summary": "Peter Parker and Miles Morales share the job of protecting a larger Marvel’s New York.",
+        "description": "Use web wings to glide between Manhattan, Brooklyn and Queens. Switch heroes to combine Peter’s symbiote abilities with Miles’s bioelectric powers as Venom emerges.",
+        "hero": null,
+        "featured": true,
+        "official_url": "https://store.steampowered.com/app/2651280/",
+        "trailer_url": "https://www.youtube.com/watch?v=HdzlOQoG8TE",
+        "channel": "PlayStation",
+        "video_title": "Marvel’s Spider-Man 2 - Launch Trailer | PC Games",
+        "minimum": {
+            "OS": "Windows 10/11 (version 1909 or higher)",
+            "CPU": "Intel Core i3-8100 or AMD Ryzen 3 3100",
+            "GPU": "NVIDIA GeForce GTX 1650 or AMD Radeon RX 5500 XT",
+            "RAM": "16 GB RAM",
+            "Storage": "140 GB SSD",
+            "DirectX": "Not listed"
+        },
+        "recommended": {
+            "OS": "Windows 10/11 (version 1909 or higher)",
+            "CPU": "Intel Core i5-8400 or AMD Ryzen 5 3600",
+            "GPU": "NVIDIA GeForce RTX 3060 or AMD Radeon RX 5700",
+            "RAM": "16 GB RAM",
+            "Storage": "140 GB SSD",
+            "DirectX": "Not listed"
+        }
+    },
+    {
+        "catalog_key": "1888930",
+        "title": "The Last of Us Part I",
+        "edition": "Part I",
+        "developer": "Naughty Dog LLC, Iron Galaxy Studios",
+        "publisher": "PlayStation Publishing LLC",
+        "release_date": "2023-03-28",
+        "genres": [
+            "Adventure",
+            "Survival",
+            "Action"
+        ],
+        "platform": "Steam",
+        "summary": "A smuggling job pairs Joel with Ellie for a dangerous journey across the United States.",
+        "description": "Scavenge for tools and decide whether to distract or confront the infected. This remake includes Left Behind, a separate story about Ellie and her friend Riley.",
+        "hero": null,
+        "featured": false,
+        "official_url": "https://store.steampowered.com/app/1888930/",
+        "trailer_url": "https://www.youtube.com/watch?v=CxVyuE2Nn_w",
+        "channel": "PlayStation",
+        "video_title": "The Last of Us Part I - Launch Trailer | PC Games",
+        "minimum": {
+            "OS": "Windows 10 (Version 1909 or Newer)",
+            "CPU": "AMD Ryzen 5 1500X, Intel Core i7-4770K",
+            "GPU": "AMD Radeon RX 470 (4 GB), AMD Radeon RX 6500 XT (4 GB), NVIDIA GeForce GTX 970 (4 GB), NVIDIA GeForce GTX 1050 Ti (4 GB)",
+            "RAM": "16 GB RAM",
+            "Storage": "100 GB · SSD recommended",
+            "DirectX": "Not listed"
+        },
+        "recommended": {
+            "OS": "Windows 10 (Version 1909 or Newer)",
+            "CPU": "AMD Ryzen 5 3600X, Intel Core i7-8700",
+            "GPU": "AMD Radeon RX 5700 XT (8 GB), AMD Radeon RX 6600 XT (8 GB), NVIDIA GeForce RTX 2070 SUPER (8 GB), NVIDIA GeForce RTX 3060 (8 GB)",
+            "RAM": "16 GB RAM",
+            "Storage": "100 GB · SSD recommended",
+            "DirectX": "Not listed"
+        }
+    },
+    {
+        "catalog_key": "1245620",
+        "title": "ELDEN RING",
+        "edition": "Standard",
+        "developer": "FromSoftware, Inc.",
+        "publisher": "FromSoftware, Inc., Bandai Namco Entertainment",
+        "release_date": "2022-02-25",
+        "genres": [
+            "RPG",
+            "Open World",
+            "Action"
+        ],
+        "platform": "Steam",
+        "summary": "Return to the Lands Between as a Tarnished seeking the fragments of the Elden Ring.",
+        "description": "Scout the landscape on horseback, descend into catacombs and piece together a build from weapons, spells and talismans. Another path often waits beyond a difficult encounter.",
+        "hero": null,
+        "featured": true,
+        "official_url": "https://store.steampowered.com/app/1245620/",
+        "trailer_url": "https://www.youtube.com/watch?v=qqiC88f9ogU",
+        "channel": "BANDAI NAMCO Europe",
+        "video_title": "ELDEN RING – Rise, Tarnished | Official Launch Trailer",
+        "minimum": {
+            "OS": "Windows 10",
+            "CPU": "INTEL CORE I5-8400 or AMD RYZEN 3 3300X",
+            "GPU": "NVIDIA GEFORCE GTX 1060 3 GB or AMD RADEON RX 580 4 GB",
+            "RAM": "12 GB RAM",
+            "Storage": "60 GB",
+            "DirectX": "Version 12"
+        },
+        "recommended": {
+            "OS": "Windows 10/11",
+            "CPU": "INTEL CORE I7-8700K or AMD RYZEN 5 3600X",
+            "GPU": "NVIDIA GEFORCE GTX 1070 8 GB or AMD RADEON RX VEGA 56 8 GB",
+            "RAM": "16 GB RAM",
+            "Storage": "60 GB",
+            "DirectX": "Version 12"
+        }
+    },
+    {
+        "catalog_key": "2358720",
+        "title": "Black Myth: Wukong",
+        "edition": "Standard",
+        "developer": "Game Science",
+        "publisher": "Game Science",
+        "release_date": "2024-08-20",
+        "genres": [
+            "Action",
+            "RPG"
+        ],
+        "platform": "Steam",
+        "summary": "Travel as the Destined One through a world drawn from the Chinese novel Journey to the West.",
+        "description": "Experiment with staff stances, transformations and spells against figures from the legend. Detours through each chapter uncover optional duels and stories behind the journey.",
+        "hero": 5,
+        "featured": true,
+        "official_url": "https://store.steampowered.com/app/2358720/",
+        "trailer_url": "https://www.youtube.com/watch?v=bzyMLoSwYvk",
+        "channel": "Black Myth",
+        "video_title": "Black Myth: Wukong - Final Trailer | Launching August 20, 2024",
+        "minimum": {
+            "OS": "Windows 10 64-bit",
+            "CPU": "Intel Core i5-8400 / AMD Ryzen 5 1600",
+            "GPU": "NVIDIA GeForce GTX 1060 6GB / AMD Radeon RX 580 8GB",
+            "RAM": "16 GB RAM",
+            "Storage": "130 GB · SSD recommended",
+            "DirectX": "Version 11"
+        },
+        "recommended": {
+            "OS": "Windows 10 64-bit",
+            "CPU": "Intel Core i7-9700 / AMD Ryzen 5 5500",
+            "GPU": "NVIDIA GeForce RTX 2060 / AMD Radeon RX 5700 XT / INTEL Arc A750",
+            "RAM": "16 GB RAM",
+            "Storage": "130 GB SSD",
+            "DirectX": "Version 12"
+        }
+    },
+    {
+        "catalog_key": "2519060",
+        "title": "Call of Duty: Modern Warfare III",
+        "edition": "2023 release",
+        "developer": "Sledgehammer Games, Treyarch, Infinity Ward, Beenox, Raven Software, High Moon Studios, Demonware",
+        "publisher": "Activision",
+        "release_date": "2023-11-10",
+        "genres": [
+            "Shooting",
+            "Action"
+        ],
+        "platform": "Steam",
+        "summary": "Join Task Force 141 in pursuit of Vladimir Makarov across a campaign of covert operations.",
+        "description": "Open Combat Missions let you choose a route and equipment. Multiplayer revisits maps from the 2009 Modern Warfare 2, while Zombies sends squads into an open extraction zone.",
+        "hero": null,
+        "featured": false,
+        "official_url": "https://store.steampowered.com/app/3595270/",
+        "trailer_url": "https://www.youtube.com/watch?v=AkX2DSM7h4I",
+        "channel": "Call of Duty",
+        "video_title": "MWIII PC Trailer | Call of Duty: Modern Warfare III",
+        "minimum": {
+            "OS": "Windows 10 64 Bit (latest update)",
+            "CPU": "Intel Core i5-6600 or AMD Ryzen 5 1400",
+            "GPU": "NVIDIA GeForce GTX 960 / GTX 1650 or AMD Radeon RX 470",
+            "RAM": "8 GB RAM",
+            "Storage": "149 GB SSD at launch including Call of Duty HQ",
+            "DirectX": "Version 12"
+        },
+        "recommended": {
+            "OS": "Windows 10 64 Bit (latest update) or Windows 11 64 Bit (latest update)",
+            "CPU": "Intel Core i7-6700K or AMD Ryzen 5 1600X",
+            "GPU": "NVIDIA GeForce GTX 1080Ti / RTX 3060 or AMD Radeon RX 6600XT or Intel Arc A770",
+            "RAM": "16 GB RAM",
+            "Storage": "149 GB SSD at launch including Call of Duty HQ",
+            "DirectX": "Version 12"
+        }
+    },
+    {
+        "catalog_key": "3035570",
+        "title": "Assassin's Creed Mirage",
+        "edition": "Standard",
+        "developer": "Ubisoft Bordeaux",
+        "publisher": "Ubisoft",
+        "release_date": "2023-10-05",
+        "genres": [
+            "Action",
+            "Adventure",
+            "Open World"
+        ],
+        "platform": "Steam",
+        "summary": "Follow Basim from the markets of ninth-century Baghdad into the ranks of the Hidden Ones.",
+        "description": "Gather clues in the city’s districts, mark a target and use crowds to slip past guards. Smoke bombs and rooftop routes can turn a narrow escape into a clean exit.",
+        "hero": null,
+        "featured": false,
+        "official_url": "https://store.steampowered.com/app/3035570/",
+        "trailer_url": "https://www.youtube.com/watch?v=IRNOoOYVn80",
+        "channel": "Assassin's Creed",
+        "video_title": "Assassin's Creed Mirage: Launch Trailer",
+        "minimum": {
+            "OS": "Windows 10/11",
+            "CPU": "INTEL Core i7-4790K (INTEL Core i5-8400 for Intel ARC with Rebar) / Ryzen 5 1600",
+            "GPU": "Intel Arc A380 (6 GB) / NVIDIA GeForce GTX 1060 (6 GB) / AMD Radeon RX 570 (4 GB)",
+            "RAM": "8 GB RAM",
+            "Storage": "40 GB",
+            "DirectX": "Version 12"
+        },
+        "recommended": {
+            "OS": "Windows 10/11",
+            "CPU": "Intel Core i7-8700K / AMD Ryzen 5 3600",
+            "GPU": "Intel Arc A750 (8 GB) / NVIDIA GeForce GTX 1660 Ti (6 GB) / AMD Radeon RX 5600 XT (6 GB)",
+            "RAM": "16 GB RAM",
+            "Storage": "40 GB",
+            "DirectX": "Version 12"
+        }
+    },
+    {
+        "catalog_key": "2369390",
+        "title": "Far Cry 6",
+        "edition": "Standard",
+        "developer": "Ubisoft Toronto, Ubisoft Montreal, Ubisoft Kyiv, Ubisoft Shanghai, Ubisoft Berlin",
+        "publisher": "Ubisoft",
+        "release_date": "2021-10-07",
+        "genres": [
+            "Shooting",
+            "Open World",
+            "Action"
+        ],
+        "platform": "Steam",
+        "summary": "Join the guerrillas of Yara as Dani Rojas and take on the regime of Antón Castillo.",
+        "description": "Move between rural hideouts and the capital, recruiting allies and adapting makeshift weapons. Animal companions bring different ways to distract or confront patrols.",
+        "hero": null,
+        "featured": false,
+        "official_url": "https://store.steampowered.com/app/2369390/",
+        "trailer_url": "https://www.youtube.com/watch?v=mbGbLWevpC4",
+        "channel": "Ubisoft",
+        "video_title": "Far Cry 6: World Premiere Trailer | UbiFWD July 2020 | Ubisoft NA",
+        "minimum": {
+            "OS": "Windows 10 (20H1 version or newer, 64-bit versions)",
+            "CPU": "AMD Ryzen 3 1200 @ 3. GHz or Intel Core i5-4460 @ 3.1 GHz (AVX, AVX2 and SSE 4.2 support required)",
+            "GPU": "AMD RX 460 (4 GB) or NVIDIA GeForce GTX 960 (4 GB)",
+            "RAM": "8 GB RAM",
+            "Storage": "170 GB",
+            "DirectX": "Version 12"
+        },
+        "recommended": {
+            "OS": "Windows 10 (20H1 version or newer, 64-bit versions)",
+            "CPU": "AMD Ryzen 5 3600X @ 3.8 GHz or Intel Core i7-7700 @ 3.6 GHz (AVX, AVX2 and SSE 4.2 support required)",
+            "GPU": "AMD RX Vega 64 (8 GB) or NVIDIA GeForce GTX 1080 (8 GB)",
+            "RAM": "16 GB RAM",
+            "Storage": "170 GB",
+            "DirectX": "Version 12"
+        }
+    },
+    {
+        "catalog_key": "1222680",
+        "title": "Need for Speed Heat",
+        "edition": "Deluxe Edition",
+        "developer": "Ghost Games",
+        "publisher": "Electronic Arts",
+        "release_date": "2019-11-08",
+        "genres": [
+            "Racing",
+            "Open World"
+        ],
+        "platform": "Steam",
+        "summary": "Compete in sanctioned events by day and risk your reputation on Palm City streets at night.",
+        "description": "Spend daytime winnings on parts before facing police pursuits after sunset. Reach a garage to bank the reputation earned during a night run.",
+        "hero": null,
+        "featured": false,
+        "official_url": "https://store.steampowered.com/app/1222680/",
+        "trailer_url": "https://www.youtube.com/watch?v=p4Q3uh2RaZo",
+        "channel": "Need for Speed",
+        "video_title": "Need for Speed™ Heat Official Launch Trailer",
+        "minimum": {
+            "OS": "Windows 10",
+            "CPU": "FX-6350 or Equivalent; Core i5-3570 or Equivalent",
+            "GPU": "AMD: Radeon 7970/Radeon R9 280x or Equivalent; NVIDIA: GeForce GTX 760 or Equivalent",
+            "RAM": "8 GB RAM",
+            "Storage": "50 GB",
+            "DirectX": "Version 11"
+        },
+        "recommended": {
+            "OS": "Windows 10",
+            "CPU": "Ryzen 3 1300X or Equivalent; Core i7-4790 or Equivalent",
+            "GPU": "AMD: Radeon RX 480 or Equivalent; NVIDIA: GeForce GTX 1060 or Equivalent",
+            "RAM": "16 GB RAM",
+            "Storage": "50 GB",
+            "DirectX": "Version 11"
+        }
+    },
+    {
+        "catalog_key": "1846380",
+        "title": "Need for Speed Unbound",
+        "edition": "Standard",
+        "developer": "Criterion Games",
+        "publisher": "Electronic Arts",
+        "release_date": "2022-12-02",
+        "genres": [
+            "Racing",
+            "Open World"
+        ],
+        "platform": "Steam",
+        "summary": "Tune a car for a week of street races and wager your earnings on a place in Lakeshore’s biggest event.",
+        "description": "Pick races around entry fees and police attention. A custom wrap and animated driving effects give each car its own look on the road.",
+        "hero": null,
+        "featured": false,
+        "official_url": "https://store.steampowered.com/app/1846380/",
+        "trailer_url": "https://www.youtube.com/watch?v=H2Y8XCe7F9E",
+        "channel": "Need for Speed",
+        "video_title": "Need for Speed Unbound - Official Reveal Trailer (ft. A$AP Rocky)",
+        "minimum": {
+            "OS": "Windows 10 64-bit",
+            "CPU": "Ryzen 5 2600, Core i5-8600",
+            "GPU": "RX 570, GTX 1050 Ti",
+            "RAM": "8 GB RAM",
+            "Storage": "50 GB",
+            "DirectX": "Version 12"
+        },
+        "recommended": {
+            "OS": "Windows 10 64-bit",
+            "CPU": "Ryzen 5 3600, Core i7-8700",
+            "GPU": "Radeon RX5700 (8GB), GeForce RTX 2070 (8GB)",
+            "RAM": "16 GB RAM",
+            "Storage": "50 GB",
+            "DirectX": "Version 12"
+        }
+    },
+    {
+        "catalog_key": "1778820",
+        "title": "TEKKEN 8",
+        "edition": "Standard",
+        "developer": "Bandai Namco Studios Inc.",
+        "publisher": "Bandai Namco Entertainment",
+        "release_date": "2024-01-26",
+        "genres": [
+            "Fighting",
+            "Action"
+        ],
+        "platform": "Steam",
+        "summary": "Step into the next chapter of the conflict between Jin Kazama and Kazuya Mishima.",
+        "description": "Choose a fighter and learn how their Heat moves change the rhythm of a round. Arcade Quest offers a path from basic movement to longer combos.",
+        "hero": null,
+        "featured": false,
+        "official_url": "https://store.steampowered.com/app/1778820/",
+        "trailer_url": "https://www.youtube.com/watch?v=_MM4clV2qjE",
+        "channel": "Bandai Namco Entertainment America",
+        "video_title": "TEKKEN 8 – OFFICIAL LAUNCH TRAILER",
+        "minimum": {
+            "OS": "Windows 10 64-Bit",
+            "CPU": "Intel Core i5-6600K/AMD Ryzen 5 1600",
+            "GPU": "Nvidia GeForce GTX 1050Ti/AMD Radeon R9 380X",
+            "RAM": "8 GB RAM",
+            "Storage": "100 GB",
+            "DirectX": "Version 12"
+        },
+        "recommended": {
+            "OS": "Windows 10 64-Bit",
+            "CPU": "Intel Core i7-7700K/AMD Ryzen 5 2600",
+            "GPU": "Nvidia GeForce RTX 2070/AMD Radeon RX 5700 XT",
+            "RAM": "16 GB RAM",
+            "Storage": "100 GB",
+            "DirectX": "Version 12"
+        }
+    },
+    {
+        "catalog_key": "1971870",
+        "title": "Mortal Kombat 1",
+        "edition": "Standard",
+        "developer": "NetherRealm Studios, QLOC",
+        "publisher": "Warner Bros. Games",
+        "release_date": "2023-09-19",
+        "genres": [
+            "Fighting",
+            "Action"
+        ],
+        "platform": "Steam",
+        "summary": "Explore a timeline reshaped by Liu Kang, where old rivals have new histories.",
+        "description": "Pair a main fighter with a Kameo partner who can interrupt pressure or extend a combo. Follow the cinematic campaign or take those pairings into versus matches.",
+        "hero": null,
+        "featured": false,
+        "official_url": "https://store.steampowered.com/app/1971870/",
+        "trailer_url": "https://www.youtube.com/watch?v=xNLDVY5buFk",
+        "channel": "Warner Bros. Games France",
+        "video_title": "Mortal Kombat 1 - Trailer Officiel de Gameplay",
+        "minimum": {
+            "OS": "Windows 10 64-bit",
+            "CPU": "Intel Core i5-6600 | AMD Ryzen 3 3100 or Ryzen 5 2600",
+            "GPU": "Nvidia GeForce GTX 1660 or AMD Radeon RX 590 or Intel Arc A750",
+            "RAM": "8 GB RAM",
+            "Storage": "140 GB",
+            "DirectX": "Version 12"
+        },
+        "recommended": {
+            "OS": "Windows 10/11 64-bit",
+            "CPU": "Intel Core i5-8400 | AMD Ryzen 5 3600X",
+            "GPU": "Nvidia GeForce GTX 2080 Ti or AMD Radeon RX 5700 XT or Intel Arc A770",
+            "RAM": "8 GB RAM",
+            "Storage": "140 GB SSD",
+            "DirectX": "Version 12"
+        },
+        "replaces_trailer": "https://www.youtube.com/watch?v=MYa7L4jp11E"
+    },
+    {
+        "catalog_key": "990080",
+        "title": "Hogwarts Legacy",
+        "edition": "Standard",
+        "developer": "Avalanche Software",
+        "publisher": "Warner Bros. Games",
+        "release_date": "2023-02-10",
+        "genres": [
+            "RPG",
+            "Open World",
+            "Adventure"
+        ],
+        "platform": "Steam",
+        "summary": "Enter Hogwarts as a fifth-year student with an unusual connection to ancient magic.",
+        "description": "Attend classes, combine spells in duels and personalize the Room of Requirement. Beyond the castle lie villages, ruins and trails to explore by broom.",
+        "hero": null,
+        "featured": true,
+        "official_url": "https://store.steampowered.com/app/990080/",
+        "trailer_url": "https://www.youtube.com/watch?v=6H9ONlVdLhs",
+        "channel": "Warner Bros. Games UK",
+        "video_title": "Hogwarts Legacy - Official Launch Trailer",
+        "minimum": {
+            "OS": "64-bit Windows 10",
+            "CPU": "Intel Core i5-6600 (3.3Ghz) or AMD Ryzen 5 1400 (3.2Ghz)",
+            "GPU": "NVIDIA GeForce GTX 960 4GB or AMD Radeon RX 470 4GB",
+            "RAM": "16 GB RAM",
+            "Storage": "85 GB",
+            "DirectX": "Version 12"
+        },
+        "recommended": {
+            "OS": "64-bit Windows 10",
+            "CPU": "Intel Core i7-8700 (3.2Ghz) or AMD Ryzen 5 3600 (3.6 Ghz)",
+            "GPU": "NVIDIA GeForce 1080 Ti or AMD Radeon RX 5700 XT or INTEL Arc A770",
+            "RAM": "16 GB RAM",
+            "Storage": "85 GB SSD",
+            "DirectX": "Version 12"
+        }
+    },
+    {
+        "catalog_key": "227300",
+        "title": "Euro Truck Simulator 2",
+        "edition": "Base game",
+        "developer": "SCS Software",
+        "publisher": "SCS Software",
+        "release_date": "2012-10-18",
+        "genres": [
+            "Simulation"
+        ],
+        "platform": "Steam",
+        "summary": "Take your first haul across Europe and grow a small trucking business into a fleet.",
+        "description": "Plan routes around delivery deadlines and rest stops, then use the proceeds to buy trucks, hire drivers and open garages along new routes.",
+        "hero": null,
+        "featured": false,
+        "official_url": "https://store.steampowered.com/app/227300/",
+        "trailer_url": "https://www.youtube.com/watch?v=xlTuC18xVII",
+        "channel": "SCS Software",
+        "video_title": "Euro Truck Simulator 2 Promo Trailer",
+        "minimum": {
+            "OS": "Windows 10 64-bit",
+            "CPU": "Intel Core i5-6400 or AMD Ryzen 3 1200 or similar",
+            "GPU": "NVIDIA GeForce GTX 660 or AMD Radeon RX 460 or Intel HD 630 (2GB VRAM)",
+            "RAM": "8 GB RAM",
+            "Storage": "25 GB (Euro Truck Simulator 2 base game)",
+            "DirectX": "Not listed"
+        },
+        "recommended": {
+            "OS": "Windows 10 64-bit",
+            "CPU": "Intel Core i5-9600 or AMD Ryzen 5 3600 or similar",
+            "GPU": "NVIDIA GeForce GTX 1660 or AMD Radeon RX 590 (2GB VRAM)",
+            "RAM": "12 GB RAM",
+            "Storage": "25 GB (Euro Truck Simulator 2 base game)",
+            "DirectX": "Not listed"
+        }
+    },
+    {
+        "catalog_key": "2215430",
+        "title": "Ghost of Tsushima Director's Cut",
+        "edition": "Director’s Cut",
+        "developer": "Sucker Punch Productions, Nixxes Software",
+        "publisher": "PlayStation Publishing LLC",
+        "release_date": "2024-05-16",
+        "genres": [
+            "Action",
+            "Open World",
+            "Adventure"
+        ],
+        "platform": "Steam",
+        "summary": "Ride across Tsushima with Jin Sakai as the Mongol invasion forces him to rethink how he fights.",
+        "description": "Shift sword stances in open combat or approach an encampment unseen. The Director’s Cut extends Jin’s journey to Iki Island.",
+        "hero": null,
+        "featured": true,
+        "official_url": "https://store.steampowered.com/app/2215430/",
+        "trailer_url": "https://www.youtube.com/watch?v=BWktKH0eW5I",
+        "channel": "PlayStation",
+        "video_title": "Ghost of Tsushima Director's Cut - Launch Trailer | PC Games",
+        "minimum": {
+            "OS": "Windows 10",
+            "CPU": "Intel Core i3-7100 or AMD Ryzen 3 1200",
+            "GPU": "NVIDIA GeForce GTX 960 or AMD Radeon RX 5500 XT",
+            "RAM": "8 GB RAM",
+            "Storage": "75 GB SSD",
+            "DirectX": "Not listed"
+        },
+        "recommended": {
+            "OS": "Windows 10",
+            "CPU": "Intel Core i5-8600 or AMD Ryzen 5 3600",
+            "GPU": "NVIDIA GeForce RTX 2060 or AMD Radeon RX 5600 XT",
+            "RAM": "16 GB RAM",
+            "Storage": "75 GB SSD",
+            "DirectX": "Not listed"
+        }
+    },
+    {
+        "catalog_key": "292030",
+        "title": "The Witcher 3: Wild Hunt — Remastered",
+        "edition": "Remastered",
+        "developer": "CD PROJEKT RED",
+        "publisher": "CD PROJEKT RED",
+        "release_date": "2026-09-29",
+        "genres": [
+            "RPG",
+            "Open World",
+            "Adventure"
+        ],
+        "platform": "Steam",
+        "summary": "Track Ciri across war-torn kingdoms and island settlements as monster hunter Geralt of Rivia.",
+        "description": "Read tracks, brew potions and prepare for contracts whose outcomes can change a village. The remaster also lets you explore from a first-person perspective.",
+        "hero": null,
+        "featured": false,
+        "official_url": "https://store.steampowered.com/app/292030/",
+        "trailer_url": "https://www.youtube.com/watch?v=OlmuIckOX0c",
+        "channel": "The Witcher",
+        "video_title": "The Witcher 3: Wild Hunt — Remastered | Official Launch Trailer",
+        "minimum": {
+            "OS": "64-bit Windows 11",
+            "CPU": "Core i5-8400 / Ryzen 5 2600",
+            "GPU": "GeForce GTX 1660 / Radeon RX 5500 XT 8GB / Arc A580",
+            "RAM": "12 GB RAM",
+            "Storage": "60 GB SSD",
+            "DirectX": "Not listed"
+        },
+        "recommended": {
+            "OS": "64-bit Windows 11",
+            "CPU": "Intel Core i7 8700K / AMD Ryzen 5 3600X",
+            "GPU": "RTX 2060 Super / AMD Radeon RX 6600 XT / Intel Arc B580",
+            "RAM": "16 GB RAM",
+            "Storage": "60 GB SSD",
+            "DirectX": "Not listed"
+        }
+    },
+    {
+        "catalog_key": "1259420",
+        "title": "Days Gone",
+        "edition": "PC edition",
+        "developer": "Bend Studio",
+        "publisher": "PlayStation Publishing LLC",
+        "release_date": "2021-05-18",
+        "genres": [
+            "Survival",
+            "Open World",
+            "Action"
+        ],
+        "platform": "Steam",
+        "summary": "Cross the back roads of Oregon on a motorcycle as bounty hunter Deacon St. John.",
+        "description": "Manage fuel and repairs between survivor camps. Scout the routes of wandering hordes before placing traps or steering them through narrow passages.",
+        "hero": null,
+        "featured": false,
+        "official_url": "https://store.steampowered.com/app/1259420/",
+        "trailer_url": "https://www.youtube.com/watch?v=EVGfJkGpyok",
+        "channel": "PlayStation",
+        "video_title": "Days Gone - Launch Trailer | PC",
+        "minimum": {
+            "OS": "Windows 10 64-bits",
+            "CPU": "Intel Core i5-2500K@3.3GHz or AMD FX 6300@3.5GHz",
+            "GPU": "Nvidia GeForce GTX 780 (3 GB) or AMD Radeon R9 290 (4 GB)",
+            "RAM": "8 GB RAM",
+            "Storage": "70 GB",
+            "DirectX": "Version 11"
+        },
+        "recommended": {
+            "OS": "Windows 10 64-bits",
+            "CPU": "Intel Core i7-4770K@3.5GHz or Ryzen 5 1500X@3.5GHz",
+            "GPU": "Nvidia GeForce GTX 1060 (6 GB) or AMD Radeon RX 580 (8 GB)",
+            "RAM": "16 GB RAM",
+            "Storage": "70 GB · SSD recommended",
+            "DirectX": "Version 11"
+        }
+    }
+]
