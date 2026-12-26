@@ -319,4 +319,6 @@ In a second terminal, set `$env:QA_URL='http://127.0.0.1:8015'`, then run `node 
 - **No notification** — Check the local mail log, queue worker and `php artisan queue:failed`. The application never emails unused keys.
 - **Stale templates or routes** — Run `php artisan optimize:clear` and restart the server. Review storage/logs/laravel.log privately for exceptions.
 #   g a m e z o n e K H  
+ #   g a m e z o n e K H  
+ #   g a m e z o n e K H  
  
